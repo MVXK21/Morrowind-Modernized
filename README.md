@@ -44,18 +44,18 @@ Always start the game through MO2 (Mod Organizer 2). Running `openmw.exe` direct
 
 - **Build Navigation Mesh (optional, one-time):** pre-builds NPC pathfinding data, which reduces stutter when entering new areas. It takes a long time but only has to run once.
 - **OpenMW Launcher (settings only):** for graphics and game settings. Don't use it to change the data or content (plugin) list, because MO2 manages those.
-- **Living Morrowind (AI chat):** optional, see below.
 - **Explore Virtual Folder:** browse the combined data files.
 
 ### Living Morrowind (optional AI conversations)
 
-Living Morrowind lets you talk with NPCs using an AI model. It needs your own API key, and none is included.
+Living Morrowind lets you talk with NPCs using an AI model. It runs in its own window, outside MO2, and needs your own API key; none is included.
 
 1. Get a free Google Gemini key at [Google AI Studio](https://aistudio.google.com/). An OpenRouter key also works.
-2. In your install folder, open `mods\Living Morrowind 1.3.0\PASTE YOUR GEMINI API KEY HERE.txt`, paste your key on the last line, and save.
-3. Start the game from MO2, then run **Living Morrowind (AI chat)** from the same dropdown.
+2. **Before starting the game**, double-click `Start Living Morrowind.bat` in your install folder. The first time, paste your key when it asks and press Enter. It remembers the key after that.
+3. Leave that window open, then start the game from MO2 as usual. Living Morrowind connects to the game on its own.
+4. In game, open the normal dialogue menu, click the **\* Chat \*** topic, type, and press Enter.
 
-Your key stays on your PC. See that mod's `README.txt` for details.
+Your key stays on your PC. The launcher uses the Python bundled in `Tools`, so you don't need to install Python. See `mods\Living Morrowind 1.3.0\README.txt` for details. That README describes a separate setup, so ignore its "double-click Start Living Morrowind.py" step and use the `.bat` instead.
 
 ## Performance tips
 
