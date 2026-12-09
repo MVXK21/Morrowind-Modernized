@@ -2,7 +2,7 @@
 
 ![Morrowind Modernized](images/cover.png)
 
-A Wabbajack modlist for **The Elder Scrolls III: Morrowind** on **OpenMW 0.51**. You get about 2,000 mods, set up and ready to play from one installer.
+A Wabbajack modlist for **The Elder Scrolls III: Morrowind** on **OpenMW 0.51**. This list radically overhauls and expands Morrowind. It includes a complete graphical overhaul, countless gameplay modernizations, a new map with all visible locations, marking, custom destination tracking, location search and optional fast travel, vast new lands including Tamriel Rebuilt, Project Cyrodiil, and Skyrim Home of the Nords, innumerable new and expanded quests, a personal journal that you can actually write in, an optional item spawner, an optional mod that turns every npc in the game into a real (llm-based) conversation partner and potential follower, and countless other improvements and additions. This is Morrowind fit for 2027. You get about 2,000 mods, set up and ready to play from one installer.
 
 It's built on [**Nerevar Moon and Star (NEMAS)**](https://www.nexusmods.com/morrowind/mods/58569) by **StingDR**, used with credit. Nearly all of the work of choosing, patching and ordering these mods is theirs. Please endorse NEMAS.
 
