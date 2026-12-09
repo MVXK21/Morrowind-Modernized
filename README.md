@@ -25,7 +25,7 @@ It's built on [**Nerevar Moon and Star (NEMAS)**](https://www.nexusmods.com/morr
 
 ## Install
 
-1. Download `Morrowind Modernized.wabbajack` from the [latest release](../../releases/latest).
+1. Download `Morrowind-Modernized.wabbajack` from the [latest release](../../releases/latest).
 2. Open Wabbajack and choose **Install from disk**, then select the `.wabbajack` file.
 3. Pick an **install folder** and a **downloads folder**.
    - Use a short path such as `C:\Modlists\Morrowind Modernized`.
