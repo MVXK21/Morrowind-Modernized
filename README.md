@@ -51,7 +51,7 @@ Always start the game through MO2 (Mod Organizer 2). Running `openmw.exe` direct
 Living Morrowind lets you talk with NPCs using an AI model. It runs in its own window, outside MO2, and needs your own API key; none is included.
 
 1. Get a free Google Gemini key at [Google AI Studio](https://aistudio.google.com/). An OpenRouter key also works.
-2. **Before starting the game**, double-click `Start Living Morrowind.bat` in your install folder. The first time, paste your key when it asks and press Enter. It remembers the key after that.
+2. **Before starting the game**, double-click `Start Living Morrowind.bat` in your install folder. The first time, paste your key when it asks and press Enter. If using an openrouter key, it will then ask you for your preferred model. Type the model ID and press Enter. It remembers your model and key after that. For easiest use, create a desktop shortcut for start living morrowind.bat. Going forward, just double click the shortcut before launching the game.
 3. Leave that window open, then start the game from MO2 as usual. Living Morrowind connects to the game on its own.
 4. In game, open the normal dialogue menu, click the **\* Chat \*** topic, type, and press Enter.
 
